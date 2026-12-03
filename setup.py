@@ -35,14 +35,11 @@ with open(os.path.join(root_dir, "mia_processes", "info.py")) as f:
     code = f.read()
     exec(code, release_info)
 
-
 # Build the setup
 setup(
     name=release_info["NAME"],
     description=release_info["DESCRIPTION"],
     long_description=release_info["LONG_DESCRIPTION"],
-    license=release_info["LICENSE"],
-    classifiers=release_info["CLASSIFIERS"],
     author=release_info["AUTHOR"],
     author_email=release_info["AUTHOR_EMAIL"],
     version=release_info["VERSION"],
@@ -50,8 +47,6 @@ setup(
     packages=modules,
     package_data=pkgdata,
     platforms=release_info["PLATFORMS"],
-    install_requires=release_info["REQUIRES"],
-    extras_require=release_info["EXTRA_REQUIRES"],
     scripts=scripts,
     zip_safe=False,
 )

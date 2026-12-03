@@ -18,9 +18,9 @@ import subprocess
 # Current version
 version_major = 2
 version_minor = 8
-version_micro = 0
-# version_extra = "dev"  # leave empty for release
-version_extra = ""
+version_micro = 1
+version_extra = "dev"  # leave empty for release
+# version_extra = ""
 
 # Expected by setup.py: string of form "X.Y.Z"
 if version_extra:
@@ -81,22 +81,6 @@ if __version__.endswith("-dev"):
     if gitversion:
         __version__ = f"{__version__}+{gitversion}"
 
-# Expected by setup.py: the status of the project
-CLASSIFIERS = [
-    "Development Status :: 5 - Production/Stable",
-    "Intended Audience :: Developers",
-    "License :: OSI Approved :: CEA CNRS Inria "
-    "Logiciel Libre License, version 2.1 (CeCILL-2.1)",
-    "Topic :: Software Development :: Libraries :: Python Modules",
-    "Operating System :: OS Independent",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
-    "Programming Language :: Python :: 3 :: Only",
-    "Topic :: Scientific/Engineering",
-    "Topic :: Utilities",
-]
-
 # project descriptions
 DESCRIPTION = "mia_processes"
 LONG_DESCRIPTION = """
@@ -104,7 +88,7 @@ LONG_DESCRIPTION = """
 mia_processes
 ===============
 
-The pipelines library for the MIA [Multiparametric Image
+The pipelines library for the Mia [Multiparametric Image
 Analysis, under the POPULSE umbrella] software
 """
 
@@ -117,37 +101,7 @@ AUTHOR = "Populse team"
 AUTHOR_EMAIL = "populse-support@univ-grenoble-alpes.fr"
 URL = "http://populse.github.io/mia_processes"
 DOWNLOAD_URL = "http://populse.github.io/mia_processes"
-LICENSE = "CeCILL"
 VERSION = __version__
-CLASSIFIERS = CLASSIFIERS
 PLATFORMS = "OS Independent"
-REQUIRES = [
-    "boto",
-    "cmp",
-    "cfflib",
-    "dipy",
-    "nibabel",
-    "nilearn",
-    "nipy",
-    "nipype",
-    "nitime",
-    "nitransforms",
-    "niworkflows",
-    "numpy",
-    "openpyxl",
-    "paramiko",
-    "pyxnat",
-    "reportlab",
-    "scipy",
-    "statsmodels",
-    "templateflow",
-    "torch",
-    "vtk",
-]
-EXTRA_REQUIRES = {
-    "doc": [
-        "sphinx>=1.0",
-    ],
-}
 
 brainvisa_build_model = "pure_python"
